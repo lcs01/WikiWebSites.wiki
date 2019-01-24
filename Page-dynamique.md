@@ -1,0 +1,1 @@
+Une page web dynamique est une page web générée à la demande, par opposition à une page web statique. Le contenu d'une page web dynamique peut donc varier en fonction d'informations qui ne sont connues qu'au moment de sa consultation. Wikipédia

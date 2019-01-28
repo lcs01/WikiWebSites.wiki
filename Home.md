@@ -24,7 +24,7 @@ revenir au sommaire : https://github.com/lcs01/Wiki-Sommaire/wiki/Sommaire-de-mo
 
 ----------------------------------------------------------------------------------------------------------------------
 
-                                     Les IDE, frameworks, système de gestion de contenu 
+                        Les IDE, frameworks, système de gestion de contenu 
 
 ----------------------------------------------------------------------------------------------------------------------
 

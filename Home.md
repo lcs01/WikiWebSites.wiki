@@ -1,22 +1,17 @@
 Welcome to the WikiWebSites wiki!
 
-html 
-css
-php
-js 
-mySQL
-java( très peu utilisé pour le web) 
+ - java( très peu utilisé pour le web) 
 
 
-html : structure du site , réferencement 
+- html : structure du site , réferencement 
 
-css: mise en page , design   : SASS, simplification du CSS avec un .scss 
+ - css: mise en page , design   : SASS, simplification du CSS avec un .scss 
 
-js : action 
+ - js : action 
 
-php : base de données 
+ - php : base de données 
 
-mySQL :base de données 
+ - mySQL :base de données 
 
 
 

@@ -1,7 +1,7 @@
 
 lié le css et le html  =
 
-exemple :  "<link rel="stylesheet" type = "text/css" media="Screen" href="css/style.css">"
+exemple :  "link rel="stylesheet" type = "text/css" media="Screen" href="css/style.css"
 
 
 lié le js et le html = script 

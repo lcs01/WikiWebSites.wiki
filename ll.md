@@ -1,11 +1,3 @@
-Welcome to the WikiWebSites wiki!
-
-Websites 
-
-
-Manipulation du DOM 
-interface normalisé standard interface
-
 
 lié le css et le html  =
 

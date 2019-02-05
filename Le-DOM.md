@@ -8,4 +8,4 @@ interface normalisé standard interface
 
  - getElement
  
- - querySelectro 
+ - querySelector

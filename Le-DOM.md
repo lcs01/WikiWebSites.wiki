@@ -9,3 +9,8 @@ interface normalisé standard interface
  - getElement
  
  - querySelector
+
+ - insertAdjacentetext insertAdjacenteHtml 
+
+
+ - getElementsByTagName('p');

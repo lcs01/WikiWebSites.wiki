@@ -14,3 +14,6 @@ interface normalisé standard interface
 
 
  - getElementsByTagName('p');
+
+
+ - innerHtml 

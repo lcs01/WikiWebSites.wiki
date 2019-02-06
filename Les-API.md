@@ -16,6 +16,8 @@ appels ajax (requete ajax)
 
  - Créer un compte puis une key sur moviedb 
 
+ - créer un fichier js et y implanter l'url de themoviedb avec l'api key 
+
 ```JS
  let url = "https://api.themoviedb.org/3/discover/movie?api_key=36cdd1c98b22cc020a7dd736f927707d"; 
 ```

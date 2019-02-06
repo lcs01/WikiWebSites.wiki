@@ -15,4 +15,6 @@ appels ajax (requete ajax)
  - var : https://api.themoviedb.org/3/discover/movie?api_key=%22+myMmoviesApiKey+%22&language=en-US&sort_by=popularity.desc&include_adult=false&include_video=false&page=1
 
 
-/*** let url = "https://api.themoviedb.org/3/discover/movie?api_key=36cdd1c98b22cc020a7dd736f927707d"; ****/
+```JS
+ let url = "https://api.themoviedb.org/3/discover/movie?api_key=36cdd1c98b22cc020a7dd736f927707d"; 
+```

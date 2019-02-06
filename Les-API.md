@@ -21,3 +21,8 @@ appels ajax (requete ajax)
 ```JS
  let url = "https://api.themoviedb.org/3/discover/movie?api_key=36cdd1c98b22cc020a7dd736f927707d"; 
 ```
+
+
+
+
+ - a mettre dans wiki temrinal/ scripshell =  Utiliser la commande dpkg –get-selections > pkg.list

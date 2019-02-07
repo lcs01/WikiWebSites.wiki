@@ -24,5 +24,18 @@ appels ajax (requete ajax)
 
 
 
+ Les principaux points à retenir de ce chapitre sont les suivants.
+
+    Une API est un ensemble de services offert par un logiciel à d'autres logiciels. Grâce aux API, les programmes informatiques peuvent interagir entre eux.
+
+    Les API web sont des API accessibles via HTTP ou HTTPS. Elles utilisent souvent le format JSON. Il existe d'autres types d'API, accessibles via d'autres protocoles.
+
+    On consomme une API web dans un programme au moyen d'un appel AJAX. Auparavant, il faut étudier sa documentation ou la tester à l'aide d'une extension de navigateur comme RESTClient ou Postman.
+
+    De plus en plus de sites et de services en ligne proposent des API web. Certaines sont ouvertes tandis que d'autres sont soumises à authentification, par exemple au moyen d'une clé d'accès.
+
+
+
+
 
  - a mettre dans wiki temrinal/ scripshell =  Utiliser la commande dpkg –get-selections > pkg.list

@@ -1,0 +1,1 @@
+Un logiciel de synthèse vocale qui restitue oralement le contenu de la page et permet d’interagir avec celle-ci.

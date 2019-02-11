@@ -1,0 +1,1 @@
+L’approche de la qualité Web est fondée sur la prise en compte de l’expérience utilisateur, ainsi que la formalisation des attentes sous forme de bonnes pratiques dont la valeur ajoutée et le respect sont mesurables.
